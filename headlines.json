@@ -1,10 +1,11 @@
 {
   "date": "November 30, 2026",
   "headlines": [
-    {"text": "Fed holds rates at 3.75%-4.00% in a 10-2 vote, with two governors dissenting in favor of a hike, as markets brace for the Dec. 8-9 decision", "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html"},
+    {"text": "New York Fed chief John Williams says a December rate hike looks all but locked in, floating a jump to a half-point move if the Fed doesn't clearly signal more hikes coming in January", "url": "https://axios.com/2026/11/18/interest-rates-new-york-fed"},
+    {"text": "October payrolls surged 165,000 and unemployment fell to 4.1%, pushing market-implied odds of a December Fed rate hike to roughly 80%", "url": "https://247wallst.com/investing/2026/11/09/more-rate-hikes-are-coming-as-job-growth-accelerated-unemployment-fell/"},
     {"text": "OPEC+ punts on 2027 oil output quotas, deferring the decision to a June 2027 meeting after Iraq and Kazakhstan contest capacity assessments; Brent ticks up near $96", "url": "https://meobserver.news/energy/2026/11/30/opecs-six-month-gamble-defending-prices-or-losing-market-share/"},
     {"text": "Dow, S&P 500 and Nasdaq futures rise Monday, building on last week's sharp rebound after the S&P 500 closed Friday at 7,297.49, up 5.6% for the week", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"},
-    {"text": "Nvidia shares dip in premarket trading as CEO Jensen Huang braces for congressional testimony this week over alleged chip diversion to China and ties to an accused Chinese spy", "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"},
+    {"text": "Nvidia's Jensen Huang is set to testify behind closed doors before House China, Intelligence and Foreign Affairs panels Dec. 1 over alleged ties to a suspected Chinese spy, with GC Tim Teter following Dec. 2", "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"},
     {"text": "Wall Street closes out a rocky, volatile November with a rally, but the Nasdaq remains in correction territory as strategists warn 'the real test is still ahead'", "url": "https://que.com/wall-streets-wild-november-ends-with-a-rebound-but-the-real-test-is-still-ahead/"}
   ]
 }
