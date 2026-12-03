@@ -1,12 +1,11 @@
 {
-  "date": "December 2, 2026",
+  "date": "December 3, 2026",
   "headlines": [
     {"text": "Warren Buffett, the 'Oracle of Omaha,' dies at age 96, Berkshire Hathaway confirms", "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"},
-    {"text": "Ex-Nvidia CEO Jensen Huang testifies before Congress amid Megaspeed China-spy chip-smuggling scandal", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"},
-    {"text": "Dow closes at a record high while Nasdaq slides as Nvidia-linked tech selloff deepens", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"},
-    {"text": "Salesforce shares sink after the bell on weak earnings and revenue guidance", "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"},
-    {"text": "CME FedWatch data show markets pricing roughly an 88% chance the Fed hikes rates a quarter point at its Dec. 9 meeting", "url": "https://www.hellenicshippingnews.com/fed-rate-hike-odds-in-december-at-88-after-hot-cpi-cme-fedwatch/"},
-    {"text": "Tesla and SpaceX move closer to a merger ahead of Tesla's Dec. 3 annual meeting, with a deal possibly announced as soon as December", "url": "https://www.techrepublic.com/article/news-spacex-tesla-merger-talks-december-2026/"},
-    {"text": "Trump hails 'most significant bipartisan victory' as permitting reform bill advances, with Marvell, Okta and CrowdStrike in focus", "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"}
+    {"text": "Nvidia CEO Jensen Huang faces public Senate Banking Committee grilling today over China chip-smuggling claims", "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-senate-majority-leader-live-updates-rcna612074"},
+    {"text": "Tesla holds annual meeting today as ISS, Glass Lewis urge shareholders to oust chair Robyn Denholm amid SpaceX merger talks", "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/"},
+    {"text": "Dow notches seventh straight gain to a record close while Nasdaq lags as Fed rate-hike fears resurface", "url": "https://stocksdownunder.com/us-stock-market-today-dow-rises-nasdaq-falls/"},
+    {"text": "Trump hails 'most significant bipartisan victory' as permitting reform bill advances, with Marvell, Okta and CrowdStrike in focus", "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"},
+    {"text": "November jobs report due Friday looms as key input for the Fed's Dec. 9 rate decision", "url": "https://www.bls.gov/schedule/2026/12_sched.htm"}
   ]
 }
