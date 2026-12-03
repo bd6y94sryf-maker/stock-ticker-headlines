@@ -1,10 +1,11 @@
 {
   "date": "December 3, 2026",
   "headlines": [
-    {"text": "Warren Buffett, the 'Oracle of Omaha,' dies at age 96, Berkshire Hathaway confirms", "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"},
-    {"text": "Nvidia CEO Jensen Huang faces public Senate Banking Committee grilling today over China chip-smuggling claims", "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-senate-majority-leader-live-updates-rcna612074"},
+    {"text": "Wall Street still mourning Warren Buffett as markets digest death of the 'Oracle of Omaha' at 96", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"},
+    {"text": "Nvidia CEO Jensen Huang testifies publicly before Senate Banking Committee, denies giving confidential info to alleged Chinese spy", "url": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html"},
+    {"text": "Nasdaq futures slide and chip stocks retreat as Nvidia faces fresh scrutiny following Huang's congressional grilling", "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014028920.html"},
     {"text": "Tesla holds annual meeting today as ISS, Glass Lewis urge shareholders to oust chair Robyn Denholm amid SpaceX merger talks", "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/"},
-    {"text": "Dow notches seventh straight gain to a record close while Nasdaq lags as Fed rate-hike fears resurface", "url": "https://stocksdownunder.com/us-stock-market-today-dow-rises-nasdaq-falls/"},
+    {"text": "Dow notches seventh straight gain to a record close, but futures slip overnight on rate-hike jitters", "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"},
     {"text": "Trump hails 'most significant bipartisan victory' as permitting reform bill advances, with Marvell, Okta and CrowdStrike in focus", "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"},
     {"text": "November jobs report due Friday looms as key input for the Fed's Dec. 9 rate decision", "url": "https://www.bls.gov/schedule/2026/12_sched.htm"}
   ]
