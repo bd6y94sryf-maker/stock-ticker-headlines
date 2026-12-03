@@ -1,10 +1,12 @@
 {
   "date": "December 3, 2026",
   "headlines": [
+    {"text": "Salesforce shares sink nearly 10% despite a Q3 earnings beat, as soft Q4 guidance and AI-disruption fears spook investors", "url": "https://247wallst.com/investing/2026/12/03/sam-altman-showed-up-on-salesforces-earnings-call-crm-stock-still-sank-10/"},
     {"text": "Bitcoin crashes as much as 13% to a two-year low near $50,862 after major tech firms jointly warn of a looming quantum-computing threat to encryption", "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/stocks-fall-and-bitcoin-tumbles-security-and-nvidia-fears-weigh"},
+    {"text": "Nvidia's Jensen Huang faces pointed Senate questioning over his alleged ties to purported Chinese spy Alice Huang in his first public congressional testimony on chip exports", "url": "https://thenextweb.com/news/jensen-huang-congress-statement-alice-huang-megaspeed-export-controls"},
     {"text": "Senate Banking Committee authorizes a subpoena for Commerce Secretary Howard Lutnick after Nvidia's Jensen Huang wraps hours of Senate testimony on China chip exports", "url": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/"},
     {"text": "Cybersecurity stocks CrowdStrike and Palo Alto Networks surge as Wall Street's AI trade pivots on the encryption scare", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"},
-    {"text": "A quarter-point Fed rate hike at the Dec. 9 FOMC meeting now looks almost certain, with futures pricing in roughly 95%+ odds", "url": "https://finance.yahoo.com/economy/policy/articles/dec-9-fed-rate-hike-180702482.html"},
+    {"text": "Traders now see the Fed hiking rates at both the Dec. 9 and January meetings, with futures pricing in 90%+ odds of a December quarter-point increase", "url": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/"},
     {"text": "November's jobs report, due Friday, looms as the last big data point before the Fed's Dec. 9 decision", "url": "https://continuumeconomics.com/a/13d43c4f/preview-due-december-4-us-november-employment-non-farm-payrolls-slower-but-far-from-weak"}
   ]
 }
