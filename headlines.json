@@ -1,11 +1,11 @@
 {
   "date": "December 4, 2026",
   "headlines": [
-    {"text": "US employers unexpectedly cut 6,000 jobs in November, far below the +86,000 forecast, as unemployment eases to 4.0% days before the Fed's Dec. 9 decision", "url": "https://qz.com/us-economy-jobs-november-unemployment-rate-120426"},
-    {"text": "Dow, S&P 500 and Nasdaq trade mixed as the shock jobs miss collides with revived AI-bubble fears from OpenAI's reported Q4 revenue shortfall", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"},
-    {"text": "Nvidia, AMD and Micron slide more than 3% as OpenAI reportedly runs roughly 20% below its Q4 revenue target, deepening AI-bubble jitters", "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"},
-    {"text": "Sen. Warren tells Nvidia's Jensen Huang he 'doesn't have credibility' after a 3.5-hour Senate grilling on alleged China chip diversion; panel authorizes a Lutnick subpoena", "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"},
-    {"text": "Bitcoin plunges toward a two-year low near $53,000 after the NSA urges a faster shift to post-quantum encryption, citing AI and quantum-computing risks", "url": "https://finance.yahoo.com/markets/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html"},
-    {"text": "Crypto-linked stocks Strategy, Coinbase and Circle sink double digits while cybersecurity and quantum names like Palo Alto Networks, CrowdStrike and Arqit Quantum rally on the encryption scare", "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears"}
+    {"text": "US employers unexpectedly cut 6,000 jobs in November and unemployment eased to 4.0%, yet traders now price a 92.5% chance the Fed hikes rates on Dec. 9", "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"},
+    {"text": "Nasdaq sheds as much as 2.7% and S&P 500 slides over 1.5% as Nvidia, AMD and Oracle tumble on a report OpenAI's revenue is running 20% below its Q4 target", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-openai-big-141546808.html"},
+    {"text": "Nvidia faces fresh scrutiny after Jensen Huang's bruising Senate hearing, with Sen. Warren accusing him of lying to Congress and pushing board-level subpoenas", "url": "https://ca.finance.yahoo.com/news/nvidia-faces-challenges-despite-huangs-050127144.html"},
+    {"text": "Bitcoin craters below $50,000 for the first time in two years as NSA quantum-encryption warnings spark a crypto-wide selloff", "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"},
+    {"text": "Coinbase declares a companywide quantum 'Code Red' as crypto-linked stocks sink while cybersecurity and quantum-security names rally", "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"},
+    {"text": "Elon Musk loses roughly $37 billion in a day as Tesla and SpaceX shares slide after Tesla's board said no deal is yet agreed on their rumored merger", "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-loses-37-billion-174943657.html"}
   ]
 }
