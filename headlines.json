@@ -1,12 +1,11 @@
 {
   "date": "December 4, 2026",
   "headlines": [
-    {"text": "November jobs report due at 8:30am ET today, the last major data point before the Fed's Dec. 9 meeting, with consensus near +86,000 vs October's 165,000", "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"},
-    {"text": "Nasdaq futures sink and Nvidia, AMD and Micron each slide more than 3% premarket on a report that OpenAI is running roughly 20% below its Q4 revenue target", "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"},
-    {"text": "Trump renews pressure on the Fed to cut rates, floating trade curbs on surplus countries, hours ahead of the November jobs report", "url": "https://www.benzinga.com/markets/equities/26/12/63862818/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-calls-for-lower-interest-rates-ahead-of-novembers-jobs-data-veev-ulta-docu-in-focus"},
+    {"text": "US employers unexpectedly cut 6,000 jobs in November, far below the +86,000 forecast, as unemployment eases to 4.0% days before the Fed's Dec. 9 decision", "url": "https://qz.com/us-economy-jobs-november-unemployment-rate-120426"},
+    {"text": "Dow, S&P 500 and Nasdaq trade mixed as the shock jobs miss collides with revived AI-bubble fears from OpenAI's reported Q4 revenue shortfall", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"},
+    {"text": "Nvidia, AMD and Micron slide more than 3% as OpenAI reportedly runs roughly 20% below its Q4 revenue target, deepening AI-bubble jitters", "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"},
     {"text": "Sen. Warren tells Nvidia's Jensen Huang he 'doesn't have credibility' after a 3.5-hour Senate grilling on alleged China chip diversion; panel authorizes a Lutnick subpoena", "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"},
     {"text": "Bitcoin plunges toward a two-year low near $53,000 after the NSA urges a faster shift to post-quantum encryption, citing AI and quantum-computing risks", "url": "https://finance.yahoo.com/markets/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html"},
-    {"text": "Crypto-linked stocks Strategy, Coinbase and Circle sink double digits while cybersecurity and quantum names like Palo Alto Networks, CrowdStrike and Arqit Quantum rally on the encryption scare", "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears"},
-    {"text": "Salesforce shares sink nearly 10% despite a Q3 earnings beat, as soft Q4 guidance and AI-disruption fears spook investors", "url": "https://247wallst.com/investing/2026/12/03/sam-altman-showed-up-on-salesforces-earnings-call-crm-stock-still-sank-10/"}
+    {"text": "Crypto-linked stocks Strategy, Coinbase and Circle sink double digits while cybersecurity and quantum names like Palo Alto Networks, CrowdStrike and Arqit Quantum rally on the encryption scare", "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears"}
   ]
 }
