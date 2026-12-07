@@ -1,11 +1,11 @@
 {
-  "date": "December 4, 2026",
+  "date": "December 7, 2026",
   "headlines": [
-    {"text": "US employers unexpectedly cut 6,000 jobs in November and unemployment eased to 4.0%, yet traders now price a 92.5% chance the Fed hikes rates on Dec. 9", "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"},
-    {"text": "Nasdaq closes down 2.4% and S&P 500 sheds 1.5% to end the week as Nvidia, AMD and Oracle tumble on a report OpenAI's revenue is running 20% below its Q4 target", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-4-132300717.html"},
-    {"text": "Nvidia faces fresh scrutiny after Jensen Huang's bruising Senate hearing, with Sen. Warren accusing him of lying to Congress and pushing board-level subpoenas", "url": "https://ca.finance.yahoo.com/news/nvidia-faces-challenges-despite-huangs-050127144.html"},
-    {"text": "Bitcoin craters below $50,000 for the first time in two years as NSA quantum-encryption warnings spark a crypto-wide selloff", "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"},
-    {"text": "Coinbase declares a companywide quantum 'Code Red' as crypto-linked stocks sink while cybersecurity and quantum-security names rally", "url": "https://cointelegraph.com/news/what-happened-in-crypto-today"},
-    {"text": "Elon Musk loses roughly $37 billion in a day as Tesla and SpaceX shares slide after Tesla's board said no deal is yet agreed on their rumored merger", "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-loses-37-billion-174943657.html"}
+    {"text": "Kalshi puts odds of a 25bp Fed rate hike at the Dec. 8-9 FOMC meeting at 97% after November payrolls unexpectedly fell by 6,000", "url": "https://fourweekmba.com/ai-kalshi-puts-a-25bp-fed-hike-at-97-after-weak-jobs-data/"},
+    {"text": "Nasdaq and S&P 500 tumble to end a rocky start to December as Dow, S&P and Nasdaq all slide alongside a plunging bitcoin", "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-slide-bitcoin-plummets-in-rocky-start-to-december-193246071.html"},
+    {"text": "Jensen Huang takes a bipartisan Senate lashing as Elizabeth Warren says it's time to break up Nvidia over China chip claims", "url": "https://wccftech.com/elizabeth-warren-says-its-time-to-break-up-nvidia-if-it-thinks-it-has-become-too-big-as-jensen-huang-says-he-believes-megaspeed-did-not-divert-gpus-to-china/"},
+    {"text": "Coinbase CEO declares a quantum 'Code Red' as AI-encryption fears slam bitcoin and crypto-linked stocks", "url": "https://coinalertnews.com/news/2026/12/03/coinbase-quantum-code-red-bitcoin"},
+    {"text": "Crypto stocks plunge while cybersecurity and quantum-computing shares rally on AI security fears", "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears"},
+    {"text": "SpaceX and Tesla boards race to seal a $3.5 trillion merger before year-end, though Musk says a deal isn't guaranteed", "url": "https://thenextweb.com/news/spacex-tesla-merger-five-directors-special-committees"}
   ]
 }
