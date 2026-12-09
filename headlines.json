@@ -1,10 +1,11 @@
 {
   "date": "December 9, 2026",
   "headlines": [
-    {"text": "Fed hikes rates 25bps to 4%-4.25% in Warsh's second rate increase this year, pencils in two more hikes for 2027 despite Trump's protests", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"},
-    {"text": "Dow, S&P 500 and Nasdaq slip as Wall Street digests the Fed's rate hike, while bitcoin climbs back above $50,000", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"},
+    {"text": "Fed hikes rates 25bps to 4%-4.25% in Warsh's second rate increase this year, dot plot points to two more hikes in 2027", "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"},
+    {"text": "Dow ends flat, S&P 500 and Nasdaq edge higher after wild swings as Wall Street digests Fed's hawkish 2027 outlook", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"},
+    {"text": "Nvidia shares slide again after SEC filing reveals 'material weaknesses' tied to Huang misconduct probe, delaying its 10-Q", "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"},
+    {"text": "Broadcom and Adobe report fiscal Q4 results after today's close in a key test of AI-chip and software demand", "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"},
     {"text": "Chewy shares surge as much as 27% after Q3 beat, raised outlook and $1.25 billion buyback expansion", "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-stock-jumps-q3-earnings-124001759.html"},
-    {"text": "Broadcom and Adobe set to report earnings after today's closing bell in a key test for AI-chip and software demand", "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"},
-    {"text": "Nvidia's extended 10-Q deadline arrives today after a board probe found material weaknesses in its internal controls", "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203"}
+    {"text": "Tesla stock extends its slide as the SpaceX merger talks collapse over a valuation dispute", "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"}
   ]
 }
