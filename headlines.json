@@ -1,12 +1,12 @@
 {
-  "date": "December 10, 2026",
+  "date": "December 11, 2026",
   "headlines": [
-    {"text": "Fed hikes rates 25bps to 4%-4.25% in split vote, dot plot signals more hikes ahead", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"},
-    {"text": "Dow plunges 1,587 pts (3.1%) to 49,148, S&P 500 and Nasdaq post worst day since early November as sticky CPI compounds hawkish Fed and AI-funding jitters", "url": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-thursday-22575175.php"},
-    {"text": "Nvidia's delayed 10-Q discloses board probe, internal-control weaknesses over Huang-Megaspeed ties as DOJ, SEC scrutiny mounts", "url": "https://www.techtimes.com/articles/332275/20261207/nvidia-10-q-delay-quarterly-report-late-company-withdraws-reliance-pwc-controls-report.htm"},
-    {"text": "Nvidia-backed Nscale halts construction on $45B Anthropic-linked data center over financing delays, rattling AI stocks", "url": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/"},
+    {"text": "Fed hikes rates 25bps to 4%-4.25% in split vote, dot plot signals two more hikes in 2026", "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"},
+    {"text": "Hot November CPI (3.7% YoY) deepens inflation worries, sends Dow down 1,587 pts (3.1%) to 49,148 in worst day since Nov. 5", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"},
+    {"text": "Nvidia-backed Nscale pauses construction on Anthropic's $45B Monarch data center as financing stalls, needs deal by February", "url": "https://finance.yahoo.com/technology/ai/articles/nscale-temporarily-pause-construction-anthropic-030017825.html"},
     {"text": "CoreWeave, Nebius and Iren shares slide as Nvidia warns of neocloud funding delays", "url": "https://invezz.com/ca/news/2026/12/10/why-are-coreweave-nebius-and-iren-stocks-down-pre-market-on-thursday/"},
     {"text": "Broadcom surges as Q4 AI chip revenue jumps 245% and guidance tops estimates with $38.7 billion forecast", "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"},
-    {"text": "Adobe shares sink as much as 8% after hours on weak FY27 revenue outlook despite a Q4 beat", "url": "https://www.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5077409"}
+    {"text": "Adobe shares sink as much as 8% after hours on weak FY27 revenue outlook despite a Q4 beat", "url": "https://www.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5077409"},
+    {"text": "Congress scrambles to avert shutdown as funding lapses at midnight Saturday; House stopgap stalls in Senate", "url": "https://www.bostonglobe.com/2026/12/10/nation/government-shutdown-congress/"}
   ]
 }
