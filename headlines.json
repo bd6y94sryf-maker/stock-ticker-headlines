@@ -1,11 +1,11 @@
 {
-  "date": "December 14, 2026",
+  "date": "December 15, 2026",
   "headlines": [
     {"text": "Fed's Musalem says \"a few more rate increases\" are needed, with markets pricing quarter-point hikes at the Jan. and March meetings", "url": "https://finance.yahoo.com/economy/policy/articles/fed-musalem-sees-few-more-153515076.html"},
-    {"text": "S&P 500 sinks about 1.1%, Dow and Nasdaq close lower as Oracle's earnings raise the stakes for Micron and the AI trade", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"},
-    {"text": "Oracle shares pop in after-hours trading as fiscal Q2 revenue beats guidance and cloud revenue jumps 80% to $14.3B", "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"},
-    {"text": "Bristol Myers Squibb plunges ~8% after milvexian misses its primary endpoint in a Phase 3 stroke-prevention trial", "url": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-stocks-plunge-174221823.html"},
-    {"text": "Anthropic shares swing as brokerages including Goldman and Morgan Stanley initiate at buy ahead of Tuesday's 303M-share lockup release", "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html"},
-    {"text": "G20 leaders convene at Trump's Doral resort near Miami for day one of the summit, with the Iran war and Hormuz shipping high on the agenda", "url": "https://ktar.com/national-news/global-leaders-head-to-miami-for-the-g20-as-questions-abound-about-relevance-of-big-global-forums"}
+    {"text": "Dow, S&P 500 and Nasdaq futures rise as Oracle's cloud beat lifts sentiment while bitcoin extends its slide and traders await November's PPI reading", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"},
+    {"text": "Oracle's fiscal Q2 cloud revenue jumps 80% to $14.3B on a guidance beat, raising the stakes for Micron and the AI trade", "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"},
+    {"text": "Anthropic shares drop as the first 303M-share IPO lockup expires today and OpenAI's new GPT-6.3 Astra model stokes competitive jitters", "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"},
+    {"text": "G20 leaders gather for day two at Trump's Doral resort near Miami, with the Iran war and Hormuz shipping high on the agenda", "url": "https://ktar.com/national-news/global-leaders-head-to-miami-for-the-g20-as-questions-abound-about-relevance-of-big-global-forums"},
+    {"text": "Bristol Myers Squibb plunges ~8% after milvexian misses its primary endpoint in a Phase 3 stroke-prevention trial", "url": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-stocks-plunge-174221823.html"}
   ]
 }
