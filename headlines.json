@@ -1,12 +1,12 @@
 {
   "date": "December 17, 2026",
   "headlines": [
-    {"text": "Wall Street rallies hard into the close, with the Nasdaq surging nearly 4% as chip stocks lead a broad tech rebound", "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-sharply-as-nasdaq-surges-nearly-4-at-thursdays-close/"},
-    {"text": "Philadelphia Semiconductor Index jumps nearly 6% as chip stocks stage a sharp rebound, with Micron and Apple dealmaking in focus", "url": "https://www.techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal"},
-    {"text": "Lutnick tells Senate he expects Chinese national Alice Huang and an associate to be indicted \"very soon\" over Nvidia chip diversion to China", "url": "https://www.yahoo.com/news/politics/live/commerce-secretary-howard-lutnick-testifies-before-congress-about-nvidia-today--follow-live-updates-120000675.html"},
+    {"text": "Micron shares surge after hours as blowout Q1 earnings and guidance crush AI-memory demand expectations", "url": "https://finance.yahoo.com/news/why-micron-stock-soaring-hours-224338220.html"},
+    {"text": "Wall Street closes lower, Nasdaq down 1.8%, as AI-concentration fears hit Nvidia, Broadcom and Oracle", "url": "https://finance.yahoo.com/news/stock-market-today-dec-17-223324724.html"},
+    {"text": "Broadcom slides nearly 4.5% on China AI-chip breakthrough and AI-buildout valuation worries", "url": "https://finance.yahoo.com/news/stock-market-today-dec-17-223340149.html"},
+    {"text": "Commerce Secretary Lutnick tells Senate he expects indictments 'very soon' over Nvidia chip diversion to China", "url": "https://www.yahoo.com/news/politics/live/commerce-secretary-howard-lutnick-testifies-before-congress-about-nvidia-today--follow-live-updates-120000675.html"},
     {"text": "Bank of England stuns markets by holding rates at 4% instead of the widely expected hike, sending sterling lower", "url": "https://www.exchangerates.org.uk/news/47995/2026-12-17-pound-sterling-today-gbp-slides-on-bank-of-england-hold.html"},
-    {"text": "Fed's Musalem says \"a few more rate increases\" are needed, with markets pricing quarter-point hikes at the Jan. and March meetings", "url": "https://finance.yahoo.com/economy/policy/articles/fed-musalem-sees-few-more-153515076.html"},
-    {"text": "Bank stocks slide deeper into a bear market as cybersecurity fears compound Fed-hike pressure, with the KBW Bank Index roughly 22% below its August peak", "url": "https://journalarta.com/en/2026/12/16/bank-stocks-bear-market-cyber-risk-fed-hikes/"},
-    {"text": "Micron's fiscal Q1 earnings land after today's close, testing its $61.5B revenue guide as AI memory demand stays red-hot", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"}
+    {"text": "Fed's Musalem says \"a few more rate increases\" are needed, with markets pricing hikes at the Jan. and March meetings", "url": "https://finance.yahoo.com/economy/policy/articles/fed-musalem-sees-few-more-153515076.html"},
+    {"text": "Bank stocks slide deeper into a bear market as cybersecurity fears compound Fed-hike pressure", "url": "https://journalarta.com/en/2026/12/16/bank-stocks-bear-market-cyber-risk-fed-hikes/"}
   ]
 }
