@@ -1,10 +1,10 @@
 {
-  "date": "December 16, 2026",
+  "date": "December 17, 2026",
   "headlines": [
     {"text": "Fed's Musalem says \"a few more rate increases\" are needed, with markets pricing quarter-point hikes at the Jan. and March meetings", "url": "https://finance.yahoo.com/economy/policy/articles/fed-musalem-sees-few-more-153515076.html"},
     {"text": "S&P 500 closes up 1.17% and Nasdaq jumps 1.48% as chipmakers rally on hopes Trump signaled to Xi the US will ease AI-chip export limits to China", "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html"},
-    {"text": "Bank stocks tumble into a bear market -- Capital One, Goldman Sachs and six more of the biggest US lenders now down 20%+ from their highs", "url": "https://financefeeds.com/bank-stocks-bear-market-goldman-bofa-capital-one/"},
-    {"text": "Micron shares jump as much as 7% a day ahead of its fiscal Q1 earnings as investors bet on continued AI memory-chip demand", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"},
-    {"text": "AstraZeneca signs definitive deal to buy obesity drugmaker Rhythm Pharmaceuticals for ~$10.1B cash plus a $1.1B contingent payout, bolstering its Alexion rare-disease unit", "url": "https://www.sec.gov/Archives/edgar/data/0001649904/000110465926137100/tm2631842d1_ex99-1.htm"}
+    {"text": "Bank stocks' bear market deepens as cybersecurity fears pile onto Fed rate-hike worries, with the KBW Bank Index now roughly 23% below its August peak", "url": "https://axios.com/2026/12/15/banks-cybersecurity-ai-stocks"},
+    {"text": "Commerce Secretary Lutnick faces a bipartisan grilling before the Senate Banking Committee today over Nvidia AI chip exports to China", "url": "https://newsweek.com/scott-jennings-warns-howard-lutnick-of-gop-rough-ride-over-nvidia-12825381"},
+    {"text": "Micron reports fiscal Q1 earnings after today's close, testing its $61.5B revenue guide as options markets price in a roughly 10% stock swing", "url": "https://www.fxstreet.com/news/micron-earnings-put-ai-memory-demand-and-pricing-in-focus-202612170713"}
   ]
 }
