@@ -1,11 +1,11 @@
 {
   "date": "December 18, 2026",
   "headlines": [
-    {"text": "Wall Street notches a third straight gain as S&P 500 closes at 7,301.33 (+1.46%), its best close since Dec. 3, with Nasdaq up 1.92% through a record triple-witching expiration", "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-18"},
-    {"text": "Micron shares tumble 6.2% Friday as AI-memory guidance jitters deepen even as the broader market rallies", "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"},
-    {"text": "Commerce Secretary Lutnick faces bipartisan Senate grilling over Nvidia chip diversion to China, warns more indictments are coming 'very soon'", "url": "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519"},
+    {"text": "S&P 500 surges 1.5% to close at 7,301.33 and Nasdaq jumps 1.9% as a record $7.6T triple-witching expiration caps the best 3-day run since April 2025", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-223301340.html"},
+    {"text": "Micron shares tumble 6.2% Friday on AI-memory guidance jitters even as the broader market rallies into the weekend", "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"},
+    {"text": "Commerce Secretary Lutnick deflects blame at fiery Senate hearing on Nvidia chip diversion to China; senators of both parties fume but Wall Street is relieved", "url": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190"},
     {"text": "Anthropic in talks to borrow $17B from Goldman, Apollo and Blackstone to buy Nvidia chips, the first deal under Nvidia's $500B AI financing push", "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"},
-    {"text": "Nvidia reportedly lets Amazon delay GPU payments up to a year and gives Meta 90 days, FT reports, as its accounts receivable balloon", "url": "https://www.techspot.com/news/114974-nvidia-offering-amazon-meta-buy-now-pay-later.html"},
-    {"text": "Fed's unanimous Dec. 9 quarter-point hike to 4.00%-4.25% came with a 2027 dot plot penciling in further hikes, keeping rate-cut bets shelved even as stocks rally", "url": "https://gvwire.com/2026/12/09/instant-view-fed-unanimously-raises-rates-by-a-quarter-point/"}
+    {"text": "Apple strikes $8.5B deal with Micron to build US-made memory for its 5G modems at a Virginia fab, part of Apple's $600B domestic manufacturing push", "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"},
+    {"text": "Nvidia reportedly lets Amazon delay GPU payments up to a year and gives Meta 90 days, FT reports, as its accounts receivable balloon", "url": "https://www.techspot.com/news/114974-nvidia-offering-amazon-meta-buy-now-pay-later.html"}
   ]
 }
