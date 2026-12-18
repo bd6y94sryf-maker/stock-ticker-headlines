@@ -1,12 +1,11 @@
 {
   "date": "December 18, 2026",
   "headlines": [
-    {"text": "Fed hikes to 4.00%-4.25%; markets now price elevated odds of another hike at the Jan. 26-27 meeting as rate-cut bets evaporate", "url": "https://finance.yahoo.com/economy/policy/articles/markets-now-pricing-rate-hikes-110057917.html"},
-    {"text": "Dow, S&P 500 and Nasdaq extend their rally into a third straight session Friday as the chip-led relief rally from Lutnick's testimony carries through", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"},
-    {"text": "Nvidia reportedly gives Amazon up to a year and Meta 90 days to pay for AI chips, FT reports, as its accounts receivable balloon", "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"},
-    {"text": "Anthropic in talks to borrow $17B from Goldman, Apollo and Blackstone to buy Nvidia chips, the first deal under Nvidia's $500B AI financing push", "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html"},
+    {"text": "Dow and S&P 500 rally toward a possible Santa Claus rally as Wall Street churns through a $7.6T triple-witching options expiration", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"},
+    {"text": "Commerce Secretary Lutnick faces bipartisan Senate grilling over Nvidia chip diversion to China, warns more indictments are coming 'very soon'", "url": "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519"},
+    {"text": "Anthropic in talks to borrow $17B from Goldman, Apollo and Blackstone to buy Nvidia chips, the first deal under Nvidia's $500B AI financing push", "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"},
+    {"text": "Nvidia reportedly lets Amazon delay GPU payments up to a year and gives Meta 90 days, FT reports, as its accounts receivable balloon", "url": "https://www.techspot.com/news/114974-nvidia-offering-amazon-meta-buy-now-pay-later.html"},
     {"text": "Micron shares slide despite a record Q1 beat as a cautious revenue outlook reignites AI-memory jitters", "url": "https://www.fool.com/investing/2026/12/17/micron-is-down-on-earnings-should-you-buy-the-dip/"},
-    {"text": "Commerce Secretary Lutnick tells Senate more indictments are coming 'very soon' over Nvidia chip diversion to China", "url": "https://www.yahoo.com/news/politics/live/commerce-secretary-howard-lutnick-testifies-before-congress-about-nvidia-today--follow-live-updates-120000675.html"},
-    {"text": "S&P Global flash US PMI slides to a 9-month low of 51.3 in December as factory output contracts", "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"}
+    {"text": "Fed's unanimous Dec. 9 quarter-point hike to 4.00%-4.25% came with a 2027 dot plot penciling in further hikes, keeping rate-cut bets shelved", "url": "https://gvwire.com/2026/12/09/instant-view-fed-unanimously-raises-rates-by-a-quarter-point/"}
   ]
 }
