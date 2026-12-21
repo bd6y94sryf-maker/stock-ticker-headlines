@@ -1,11 +1,10 @@
 {
-  "date": "December 18, 2026",
+  "date": "December 21, 2026",
   "headlines": [
-    {"text": "S&P 500 surges 1.5% to close at 7,301.33 and Nasdaq jumps 1.9% as a record $7.6T triple-witching expiration caps the best 3-day run since April 2025", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-223301340.html"},
-    {"text": "Micron shares tumble 6.2% Friday on AI-memory guidance jitters even as the broader market rallies into the weekend", "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"},
-    {"text": "Commerce Secretary Lutnick deflects blame at fiery Senate hearing on Nvidia chip diversion to China; senators of both parties fume but Wall Street is relieved", "url": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190"},
-    {"text": "Anthropic in talks to borrow $17B from Goldman, Apollo and Blackstone to buy Nvidia chips, the first deal under Nvidia's $500B AI financing push", "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"},
-    {"text": "Apple strikes $8.5B deal with Micron to build US-made memory for its 5G modems at a Virginia fab, part of Apple's $600B domestic manufacturing push", "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"},
-    {"text": "Nvidia reportedly lets Amazon delay GPU payments up to a year and gives Meta 90 days, FT reports, as its accounts receivable balloon", "url": "https://www.techspot.com/news/114974-nvidia-offering-amazon-meta-buy-now-pay-later.html"}
+    {"text": "Dow, S&P 500 and Nasdaq futures edge higher as Wall Street kicks off the holiday-shortened Christmas trading week", "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"},
+    {"text": "Nvidia jumps ~3% and Alphabet ~3.6% premarket as chips and megacaps extend their late-2026 rally", "url": "https://piqmarkets.com/story/us-equity-futures-rise-as-chips-and-megacaps-extend-rally"},
+    {"text": "Traders brace for Wednesday's PCE inflation report, the Fed's favored gauge, as the holiday week's key data test looms", "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"},
+    {"text": "Anthropic officially joins the Nasdaq-100 today in place of CoreWeave, a shift JPMorgan estimates will spur $12.7B in passive index buying", "url": "https://stockanalysis.com/news/nasdaq-100-reconstitution-2026-coreweave-out/"},
+    {"text": "Australia's ASX climbs about 1% in a broad rally even as a market strategist calls a 2027 recession a 'coin toss'", "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"}
   ]
 }
