@@ -1,11 +1,10 @@
 {
-  "date": "December 21, 2026",
+  "date": "December 22, 2026",
   "headlines": [
-    {"text": "Dow, S&P 500, and Nasdaq close higher Monday, extending their win streak to a fourth day as Wall Street opens the holiday-shortened week", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"},
-    {"text": "Chip-equipment makers KLA, Applied Materials, and Lam Research slide as a new China sales-curb bill advances in the House", "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"},
-    {"text": "Anthropic slides 7% in its Nasdaq-100 trading debut, snapping a six-day winning streak", "url": "https://247wallst.com/investing/2026/12/21/anthropic-slides-7-on-its-first-day-in-the-nasdaq-100-snapping-a-six-day-winning-streak-as-index-driven-support-is-put-to-the-test/"},
-    {"text": "Alphabet climbs as Google's new 'Gemini Helium' model lifts the stock and helps the Nasdaq hold its gains", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"},
-    {"text": "Capital One agrees to buy Cars.com for $17 a share in an all-cash deal valuing it at roughly $993 million", "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636d8k.htm"},
-    {"text": "Traders brace for Wednesday's PCE inflation report, the Fed's preferred gauge, in the holiday-shortened week", "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"}
+    {"text": "Congress sends sweeping AI chip-export crackdown on China to Trump's desk after the House passes it 331-0", "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"},
+    {"text": "Nasdaq futures sink and chip stocks slide Tuesday as the market's four-day rally pauses on the new China export curbs, while Dow futures hold slight gains", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"},
+    {"text": "US stocks poised to snap a four-day winning streak as stricter chip-export rules and Mideast-driven oil gains weigh on sentiment", "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"},
+    {"text": "Traders brace for Wednesday's PCE inflation report, the Fed's preferred gauge, in the holiday-shortened week", "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"},
+    {"text": "Capital One's all-cash, roughly $993 million deal to acquire Cars.com moves ahead as the pending merger awaits close", "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636d8k.htm"}
   ]
 }
