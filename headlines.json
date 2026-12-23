@@ -1,11 +1,10 @@
 {
   "date": "December 23, 2026",
   "headlines": [
-    {"text": "Wall Street awaits the November PCE report due at 8:30am ET, with markets pricing roughly 83% odds of a January Fed rate hike", "url": "https://www.fxstreet.com/news/dow-jones-futures-gain-ahead-of-november-us-pce-inflation-data-202612230857"},
-    {"text": "House passes sweeping AI chip export-control bill 331-0, sending curbs on Nvidia's China sales to Trump's desk", "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"},
-    {"text": "Nvidia bucks the chip-sector slide, rising nearly 2% as investors say the new export bill mostly codifies curbs already baked into its guidance", "url": "https://www.ibtimes.com.au/nvidia-shares-us-china-ai-chip-export-controls-1881381"},
-    {"text": "Applied Materials and other chip-equipment makers slide as the export bill threatens their China-exposed sales", "url": "https://www.fool.com/investing/2026/12/21/why-applied-materials-stock-dropped-today/"},
-    {"text": "S&P 500 notches a fourth straight gain, closing Monday at 7,349 as an Alphabet-led megacap rally offsets chip-stock weakness", "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain"},
+    {"text": "Fed's favored inflation gauge, core PCE, climbs to a three-year-high 3.4% in November as headline inflation eases to 3.8%", "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"},
+    {"text": "Trump stays noncommittal on signing Congress's unanimously passed AI chip export bill, warns curbs could send chip stocks \"down very substantially\"", "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"},
+    {"text": "Nvidia slides 4.6% to $134.93 as Trump's silence on the chip export bill rattles investors", "url": "https://financefeeds.com/why-nvidia-stock-fell-chip-export-bill-trump/"},
+    {"text": "Chip-sector selloff snaps Wall Street's four-day winning streak: S&P 500 falls to 7,318, Nasdaq drops 1.1%", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"},
     {"text": "Capital One agrees to buy Cars.com for $993 million in cash, a 32.5% premium, to expand its auto-lending and dealer-tech business", "url": "https://www.bankingdive.com/news/capital-one-acquires-cars-com-993m-auto-dealer-finance/886430/"}
   ]
 }
