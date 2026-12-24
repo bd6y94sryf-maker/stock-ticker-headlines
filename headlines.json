@@ -1,11 +1,11 @@
 {
   "date": "December 24, 2026",
   "headlines": [
-    {"text": "Stocks extend Santa Claus rally into Christmas Eve, with tech leading the S&P 500's biggest four-day run since April 2025", "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m"},
-    {"text": "Fed delivered a unanimous quarter-point hike to 4.00%-4.25% at its Dec. 9 meeting and signaled two more hikes are likely in 2027", "url": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026?position=5&total=10"},
-    {"text": "Traders now price roughly 74% odds of another Fed rate hike at the January 26-27 meeting, odds jumping in the past two weeks", "url": "https://unusualwhales.com/news/fed-january-hike-odds-rise-2026-12-12"},
-    {"text": "Trump still hasn't signed the sweeping AI chip-export bill with a Jan. 1 deadline looming, as Congress's rejected defense bill could push related chip curbs into 2027", "url": "https://newsweek.com/trumps-chip-offer-to-xi-sets-up-new-clash-with-congress-12830546"},
-    {"text": "Nvidia shares rally 3.6% as Trump voices fresh reservations about signing the AI chip-export restriction bill", "url": "https://primexbt.com/news/nvidia-stock-rallies-3-6-as-trump-voices-reservations-on-chip-export-bill/"},
-    {"text": "Anthropic (ANT) shares surge over 9% to a fresh record high, now up 47% from its IPO price, extending its post-debut rally", "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS"}
+    {"text": "Dow tops 50,000, S&P 500 nears 7,400 and Nasdaq reclaims 25,000 as the Christmas rally rolls into the holiday week", "url": "https://www.tradingview.com/news/tradingview:215975c63094b:0-nasdaq-reclaims-25-000-dow-tops-50-000-s-p-500-nears-7-400-christmas-rally-is-so-back/"},
+    {"text": "Fed delivered a unanimous quarter-point hike to 4.00%-4.25% on Dec. 9, signaling two more hikes are likely in 2027", "url": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026?position=5&total=10"},
+    {"text": "Congress passes sweeping AI chip-export bill in a 331-0 House vote, leaving Trump's signature and Nvidia's China sales in limbo", "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"},
+    {"text": "China vows 'resolute' countermeasures after Congress passes the new chip-export restrictions act", "url": "https://cryptobriefing.com/china-countermeasures-chip-export-controls-act/"},
+    {"text": "Anthropic joins the Nasdaq-100 via fast-track entry, with ANT shares swinging after its post-IPO record run", "url": "https://coingape.com/anthropic-to-join-nasdaq-100-on-dec-21-as-ant-stock-hits-new-all-time-high/"},
+    {"text": "US and China push to extend their trade truce ahead of the Jan. 10 deadline, helping lift market sentiment into year-end", "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"}
   ]
 }
