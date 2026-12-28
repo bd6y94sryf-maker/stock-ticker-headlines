@@ -1,10 +1,11 @@
 {
-  "date": "December 25, 2026",
+  "date": "December 28, 2026",
   "headlines": [
-    {"text": "Dow, S&P 500 and Nasdaq close at fresh records in Christmas Eve session as Santa Claus rally extends on trade-truce optimism", "url": "https://finance.yahoo.com/news/stock-market-today-santa-rally-212308789.html"},
-    {"text": "Fed's favored inflation gauge shows core PCE climbed to 3.4% in November, highest since 2023, bolstering bets on the Fed's January 27 rate decision", "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"},
-    {"text": "US and China extend fragile trade truce by six months to July 10, 2027, Bessent and Greer announce", "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"},
-    {"text": "Trump signals he may veto the unanimously-passed AI chip export bill, warning it risks a 'large-scale trade war'; decision due by January 1", "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"},
-    {"text": "China vows 'resolute' countermeasures over the chip export bill as it heads to Trump's desk for signature", "url": "https://cryptobriefing.com/china-countermeasures-chip-export-controls-act/"}
+    {"text": "US warship heads toward Cuba as tensions escalate and lawmakers warn Trump against military action, rattling markets", "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"},
+    {"text": "Dow, S&P 500 and Nasdaq futures slide to start the week as Cuba tensions, chip-export curbs and Fed caution weigh on sentiment", "url": "https://www.fxstreet.com/news/dow-jones-futures-slide-on-cuba-strikes-chip-curbs-and-fed-caution-202612280853"},
+    {"text": "Fed hiked rates a quarter point to 4.00%-4.25% on December 9; minutes due Wednesday as traders look for clues on a January move", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+    {"text": "Trump says 'I'm going to sign it' on sweeping AI chip-export bill blocking Blackwell sales to China, after warning it could crash chip stocks", "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/"},
+    {"text": "Nvidia shares fall more than 5% as Congress's sweeping AI chip export controls head toward becoming law", "url": "https://pro.edgex.exchange/en-US/news/article/nvidia-shares-fall-ai-chip-export-controls"},
+    {"text": "US and China extend fragile trade truce six months to July 2027, but new chip export curbs stay outside the deal", "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"}
   ]
 }
