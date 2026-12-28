@@ -1,11 +1,11 @@
 {
   "date": "December 28, 2026",
   "headlines": [
-    {"text": "Dow dips 0.2%, S&P 500 falls 0.4% as Wall Street reopens after US strike on Cuba; FAA closes Cuban airspace to US carriers until 2pm ET", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"},
+    {"text": "Dow, S&P 500 and Nasdaq close lower (-0.3%, -0.5%, -0.9%) as US strike on Cuba and China chip curbs weigh on Wall Street", "url": "https://www.washingtontimes.com/news/2026/dec/28/us-stocks-drop-following-us-strikes-cuba-pullback-big-tech-stocks/"},
+    {"text": "American Airlines cancels all Cuba flights after FAA airspace restriction; Lufthansa halts overflights for 24 hours", "url": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-cancels-cuba-flights-133727495.html"},
     {"text": "Royal Caribbean, Carnival and Norwegian Cruise shares sink 3%-4.5%, hit hardest by the Cuba strike fallout", "url": "https://stockanalysis.com/news/cruise-airline-stocks-fall-cuba-strike"},
-    {"text": "American, Delta and United shares fall as Cuba strike disrupts routes and stokes fuel and travel-disruption worries", "url": "https://www.tipranks.com/news/aal-dal-ual-airline-stocks-fall-premarket-as-u-s-strikes-cuba"},
-    {"text": "Nasdaq futures drag as Nvidia, Intel and Micron slide on renewed China chip-export fears tied to the Cuba strikes", "url": "https://stockcircle.com/feed/the-us-bombed-military-targets-in-cuba-overnight-nasdaq-futures-dropped-1-but-570bb2c8"},
-    {"text": "Trump folds and agrees to sign sweeping AI chip-export bill blocking advanced Nvidia sales to China", "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/"},
-    {"text": "Fed's December meeting minutes due Wednesday; traders eye clues on a possible January move after the recent rate decision", "url": "https://roboforex.com/blog/analysis/fomc-minutes-release-date-market-week-ahead-december-28-january-1/"}
+    {"text": "Chipmakers lead Nasdaq's slide as Micron drops ~4.5% and Nvidia, AMD each fall near 2% on renewed China export-curb fears", "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment"},
+    {"text": "AI chip-export bill curbing advanced Nvidia sales to China set to become law Jan. 2 regardless of whether Trump signs it", "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/"},
+    {"text": "Fed's December meeting minutes due Wednesday at 2pm ET; markets price ~85% odds of a January rate hike", "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"}
   ]
 }
