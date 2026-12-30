@@ -1,10 +1,11 @@
 {
   "date": "December 30, 2026",
   "headlines": [
-    {"text": "Fed's December minutes due this afternoon as traders price roughly 85% odds of another rate hike in January", "url": "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens/"},
-    {"text": "Wall Street tries to rebound from two-day slide as fading Santa Claus rally stokes bear worries", "url": "https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/"},
-    {"text": "S&P 500 and Nasdaq 100 both flash 'death cross' signals as tech-led selloff deepens", "url": "https://www.nasdaq.com/articles/sp-500-and-nasdaq-100-flashed-death-crosses-should-you-worry"},
-    {"text": "Trump lets sweeping China AI-chip export curbs become law without his signature, calling the bill unnecessary", "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/"},
-    {"text": "Oil barely moves and equities shrug off US strike on Cuban military facility, though Trump warns of a 'much more powerful' response if provoked", "url": "https://www.riotimesonline.com/oil-barely-moves-after-us-strike-on-cuba-2026/"}
+    {"text": "Fed's December 8-9 meeting minutes due at 2pm ET, with traders pricing roughly 84% odds of another rate hike in January", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+    {"text": "S&P 500 flashes first 'death cross' since 2025's tariff shock as Wall Street's Santa Claus rally sputters", "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-flashes-first-death-083629596.html"},
+    {"text": "Google says hacker stole code from two Gemini AI models in cloud breach; Alphabet slips, FBI investigating", "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-slips-fbi-probes-114534201.html"},
+    {"text": "Cybersecurity stocks CrowdStrike and Palo Alto Networks rally as Google's Gemini hack fuels security-spending bets", "url": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html"},
+    {"text": "Oracle secures up to $16 billion loan from Broadcom to buy OpenAI's custom AI chips, deepening circular-financing worries", "url": "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html"},
+    {"text": "Trump lets sweeping China AI-chip export curbs become law without his signature, calling the bill unnecessary", "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/"}
   ]
 }
